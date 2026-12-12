@@ -24,7 +24,7 @@
     "@howljs/calendar-kit": "2.0.6",
     "@mdx-js/react": "^3.0.0",
     "clsx": "^2.0.0",
-    "glob": "^10.4.2",
+    "glob": "^14.0.6",
     "prism-react-renderer": "^2.3.0",
     "raf": "^3.4.1",
     "raw-loader": "^4.0.2",
